@@ -1,0 +1,327 @@
+:root {
+    --bg-color: #fceceb;
+    /* Soft pinkish beige matching the reference */
+    --text-color: #5d4037;
+    --accent-red: #d32f2f;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    font-family: 'Nunito', sans-serif;
+    color: var(--text-color);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    display: flex;
+    width: 95%;
+    max-width: 1400px;
+    height: calc(100vh - 160px);
+    /* Exact space between top and bottom galleries */
+    position: relative;
+    align-items: center;
+    /* Ensure vertical centering of children */
+    /* margin-top removed to allow body to center it */
+    overflow: hidden;
+}
+
+/* Left components */
+.text-container {
+    flex: 1;
+    padding-left: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 10;
+    overflow-y: auto;
+    /* Allow scrolling if text is still too long */
+    max-height: 100%;
+}
+
+/* Right components */
+.tree-container {
+    flex: 1;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Typography */
+.main-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    /* Reduced significantly */
+    font-weight: 400;
+    color: #4e342e;
+    margin-bottom: 0.5rem;
+    min-height: 2.5rem;
+    line-height: 1.1;
+}
+
+.love-quote {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.5rem;
+    /* Reduced significantly */
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: #5d4037;
+    min-height: 2.5rem;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    /* Reduced significantly */
+    color: #c2185b;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    min-height: 2rem;
+}
+
+/* Timer */
+.timer-container {
+    margin-top: 2rem;
+    border-top: 2px solid #8d6e63;
+    padding-top: 1rem;
+    width: 100%;
+}
+
+.timer-label {
+    font-size: 1.2rem;
+    color: #795548;
+    margin-bottom: 0.5rem;
+}
+
+.timer {
+    font-family: 'Nunito', sans-serif;
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    font-size: 1.5rem;
+    color: #3e2723;
+}
+
+.timer span {
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.timer-text {
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+/* Photo Gallery */
+.photo-gallery {
+    position: fixed;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    /* Adjust height as needed */
+    background: #fff0f0;
+    overflow: hidden;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.photo-gallery.top {
+    top: 0;
+    border-bottom: 2px solid #ffcdd2;
+}
+
+.photo-gallery.bottom {
+    bottom: 0;
+    border-top: 2px solid #ffcdd2;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 10px;
+    animation: scrollGallery 20s linear infinite;
+    padding: 0 10px;
+}
+
+.gallery-track.reverse {
+    animation: scrollGalleryReverse 20s linear infinite;
+}
+
+.photo-item {
+    min-width: 100px;
+    height: 60px;
+    border-radius: 5px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes scrollGallery {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+
+    /* Assumes track is doubled width */
+}
+
+@keyframes scrollGalleryReverse {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Music Btn */
+.music-btn {
+    position: fixed;
+    top: 90px;
+    right: 20px;
+    background: transparent;
+    color: #ff4081;
+    border: 2px solid #ff4081;
+    padding: 10px 15px;
+    /* Adjusted for icon */
+    border-radius: 50%;
+    /* Make it circular-ish or rounded */
+    cursor: pointer;
+    box-shadow: none;
+    font-size: 1.5rem;
+    /* Larger icon */
+    font-family: 'Nunito', sans-serif;
+    z-index: 1000;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.music-btn:hover {
+    background: rgba(255, 64, 129, 0.1);
+}
+
+/* Background Hearts */
+.bg-heart {
+    position: fixed;
+    color: #ff80ab;
+    opacity: 0;
+    pointer-events: none;
+    animation: floatHeart 15s linear infinite;
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(105vh) scale(0.5);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.6;
+    }
+
+    90% {
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateY(-10vh) scale(1);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+        top: 0;
+        height: auto;
+        /* Let content dictate height on mobile */
+        min-height: calc(100vh - 160px);
+        padding-bottom: 20px;
+    }
+
+    .text-container {
+        padding: 1rem;
+        text-align: center;
+        width: 100%;
+        padding-left: 0;
+        margin-top: 10px;
+        flex: none;
+        /* Do not force flex resizing */
+    }
+
+    .tree-container {
+        height: 50vh;
+        /* Give tree half the screen height */
+        width: 100%;
+        flex: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* Optimization for small mobile screens */
+    .photo-gallery {
+        height: 60px;
+        /* Smaller galleries */
+    }
+
+    .main-container {
+        height: calc(100vh - 120px);
+        /* Adjust for smaller galleries */
+        margin-top: 60px;
+        /* Adjust for top gallery */
+    }
+
+    .main-title {
+        font-size: 2rem;
+        /* Smaller title */
+    }
+
+    .love-quote {
+        font-size: 1.2rem;
+        /* Smaller quotes */
+    }
+
+    .signature {
+        font-size: 1.8rem;
+    }
+
+    .timer span {
+        font-size: 1.8rem;
+    }
+
+    .timer-text {
+        font-size: 1rem;
+    }
+
+    .music-btn {
+        top: 70px;
+        /* Adjust button position */
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}

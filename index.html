@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All'amore della mia vita</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Great+Vibes&family=Nunito:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Photo Gallery -->
+    <div class="photo-gallery top">
+        <div class="gallery-track">
+            <!-- Real Photos -->
+            <div class="photo-item" style="background-image: url('assets/photo1.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo2.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo3.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo4.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo5.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo6.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo7.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo8.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo9.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo10.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo11.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo12.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo13.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo14.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo15.JPG');"></div>
+
+            <!-- Duplicates for Loop -->
+            <div class="photo-item" style="background-image: url('assets/photo1.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo2.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo3.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo4.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo5.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo6.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo7.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo8.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo9.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo10.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo11.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo12.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo13.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo14.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo15.JPG');"></div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <!-- Sidebar Text Content -->
+        <div class="text-container">
+            <h1 class="main-title">All'amore della mia vita:</h1>
+
+            <p class="love-quote">
+                non ti darò mai modo di farti sentire in<br>
+                competizione con nessuna.
+            </p>
+
+            <p class="love-quote">
+                perché non c'è persona che possa<br>
+                piacermi più di te, non c'è sorriso<br>
+                che possa amare più del tuo e<br>
+                e non c'è altro profumo che mi<br>
+                possa far sentire così a casa.
+            </p>
+
+            <p class="signature">— Ti Amo!</p>
+
+            <!-- Timer Section -->
+            <div class="timer-container" style="opacity: 0;">
+                <p class="timer-label">Il mio amore per te è iniziato da...</p>
+                <div id="timer" class="timer">
+                    <!-- Timer injected by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tree Canvas -->
+        <div class="tree-container">
+            <canvas id="heartTree"></canvas>
+        </div>
+    </div>
+
+    <!-- Bottom Photo Gallery -->
+    <div class="photo-gallery bottom">
+        <div class="gallery-track reverse">
+            <!-- Real Photos (Reversed order or same?) Let's mix -->
+            <div class="photo-item" style="background-image: url('assets/photo1.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo2.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo3.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo4.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo5.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo6.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo7.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo8.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo9.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo10.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo11.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo12.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo13.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo14.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo15.JPG');"></div>
+
+            <!-- Duplicates -->
+            <div class="photo-item" style="background-image: url('assets/photo1.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo2.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo3.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo4.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo5.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo6.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo7.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo8.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo9.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo10.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo11.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo12.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo13.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo14.JPG');"></div>
+            <div class="photo-item" style="background-image: url('assets/photo15.JPG');"></div>
+        </div>
+    </div>
+
+    <button id="musicBtn" class="music-btn">▶</button>
+    <audio id="bgMusic" loop>
+        <source src="assets/music.mp3" type="audio/mp3">
+    </audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
